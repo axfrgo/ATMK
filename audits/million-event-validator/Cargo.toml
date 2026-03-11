@@ -1,0 +1,26 @@
+[package]
+name = "million-event-validator"
+version = "1.0.0"
+edition = "2021"
+
+[[bin]]
+name = "million-event-validator"
+path = "src/main.rs"
+
+[dependencies]
+tokio = { version = "1.35", features = ["full"] }
+serde = { version = "1.0", features = ["derive"] }
+serde_json = "1.0"
+anyhow = "1.0"
+tracing = "0.1"
+tracing-subscriber = "0.3"
+sha2 = "0.10"
+uuid = "1.0.0"
+
+audit-ledger = { path = "../../crates/audit-ledger" }
+memory-layer = { path = "../../crates/memory-layer" }
+core-engine = { path = "../../crates/core-engine" }
+
+[profile.release]
+opt-level = 3
+lto = true

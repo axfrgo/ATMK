@@ -1,0 +1,24 @@
+[package]
+name = "core-engine"
+version.workspace = true
+edition.workspace = true
+authors.workspace = true
+license.workspace = true
+
+[dependencies]
+tokio.workspace = true
+serde.workspace = true
+serde_json.workspace = true
+thiserror.workspace = true
+tracing.workspace = true
+anyhow.workspace = true
+uuid.workspace = true
+async-trait.workspace = true
+parking_lot.workspace = true
+dashmap.workspace = true
+
+memory-layer = { path = "../memory-layer" }
+audit-ledger = { path = "../audit-ledger" }
+observability-daemon = { path = "../observability-daemon" }
+
+[dev-dependencies]
