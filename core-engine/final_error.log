@@ -1,0 +1,54 @@
+﻿
+    |     
+^^^^^^^^^^^^^^
+  System.Management.Au
+tomation.RemoteExcepti
+on
+  warning: unused 
+import: `HttpResponse`
+   --> src\auth_middle
+ware.rs:3:12
+    |
+> 3 |     Error, 
+HttpResponse,
+    |            
+^^^^^^^^^^^^
+  System.Management.Au
+tomation.RemoteExcepti
+on
+  warning: unused 
+import: `models::*`
+   --> src\auth_middle
+ware.rs:5:23
+    |
+  5 | use 
+crate::{AppState, 
+models::*};
+    |                 
+      ^^^^^^^^^
+  System.Management.Au
+tomation.RemoteExcepti
+on
+  warning: unused 
+import: `models::*`
+    --> 
+src\main.rs:12:5
+     |
+  12 | use models::*;
+     |     ^^^^^^^^^
+  System.Management.Au
+tomation.RemoteExcepti
+on
+  warning: struct 
+`TraceStep` is never 
+constructed
+    --> 
+src\models.rs:61:12
+     |
+  61 | pub struct 
+TraceStep {
+     |            
+^^^^^^^^^
+     |
+
+

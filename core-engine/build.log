@@ -1,0 +1,166 @@
+﻿cargo :     Checking 
+atmk-control-api 
+v1.0.0 (C:\Users\alexj
+\ATMK\control-hub\api)
+At line:1 char:1
++ cargo check 2>&1 | 
+Out-File -Encoding 
+utf8 build.log; 
+Get-Content bui ...
++ ~~~~~~~~~~~~~~~~
+    + CategoryInfo    
+          : NotSpeci  
+  fied: (    Checki   
+ ng at...ontrol-hu    
+b\api):String) []    
+, RemoteException
+    + FullyQualifiedE 
+   rrorId : NativeCo  
+  mmandError
+ 
+warning: unused 
+imports: 
+`HttpRequest`, 
+`HttpResponse`, 
+`get`, and `post`
+ --> src\main.rs:1:39
+  |
+1 | use 
+actix_web::{web, App, 
+HttpServer, 
+HttpResponse, 
+HttpRequest, 
+middleware, get, 
+post};
+  |                   
+                    
+^^^^^^^^^^^^  
+^^^^^^^^^^^           
+   ^^^  ^^^^
+  |
+  = note: `#[warn(unus
+ed_imports)]` (part 
+of `#[warn(unused)]`) 
+on by default
+
+warning: unused 
+imports: 
+`Deserialize` and 
+`Serialize`
+ --> src\main.rs:2:13
+  |
+2 | use 
+serde::{Deserialize, 
+Serialize};
+  |             
+^^^^^^^^^^^  ^^^^^^^^^
+
+warning: unused 
+import: 
+`std::sync::Arc`
+ --> src\main.rs:3:5
+  |
+3 | use 
+std::sync::Arc;
+  |     ^^^^^^^^^^^^^^
+
+warning: unused 
+import: 
+`parking_lot::RwLock`
+ --> src\main.rs:4:5
+  |
+4 | use 
+parking_lot::RwLock;
+  |     
+^^^^^^^^^^^^^^^^^^^
+
+warning: unused 
+import: `std::collecti
+ons::HashMap`
+ --> src\main.rs:5:5
+  |
+5 | use std::collectio
+ns::HashMap;
+  |     ^^^^^^^^^^^^^^
+^^^^^^^^^^^
+
+warning: unused 
+import: 
+`std::sync::Arc`
+ --> src\db.rs:2:5
+  |
+2 | use 
+std::sync::Arc;
+  |     ^^^^^^^^^^^^^^
+
+warning: unused 
+import: `HttpResponse`
+ --> src\auth_middlewa
+re.rs:3:12
+  |
+3 |     Error, 
+HttpResponse,
+  |            
+^^^^^^^^^^^^
+
+warning: unused 
+import: `models::*`
+  --> src\main.rs:12:5
+   |
+12 | use models::*;
+   |     ^^^^^^^^^
+
+warning: struct 
+`TraceStep` is never 
+constructed
+  --> 
+src\models.rs:61:12
+   |
+61 | pub struct 
+TraceStep {
+   |            
+^^^^^^^^^
+   |
+   = note: 
+`#[warn(dead_code)]` 
+(part of 
+`#[warn(unused)]`) on 
+by default
+
+warning: function 
+`cors_preflight` is 
+never used
+ --> 
+src\handlers.rs:6:14
+  |
+6 | pub async fn 
+cors_preflight(_req: 
+HttpRequest) -> 
+HttpResponse {
+  |              
+^^^^^^^^^^^^^^
+
+warning: function 
+`get_strategy_detail` 
+is never used
+   --> 
+src\handlers.rs:107:14
+    |
+107 | pub async fn 
+get_strategy_detail(
+    |              
+^^^^^^^^^^^^^^^^^^^
+
+warning: 
+`atmk-control-api` 
+(bin 
+"atmk-control-api") 
+generated 11 warnings 
+(run `cargo fix --bin 
+"atmk-control-api" -p 
+atmk-control-api` to 
+apply 8 suggestions)
+    Finished `dev` 
+profile [unoptimized 
++ debuginfo] 
+target(s) in 1.01s

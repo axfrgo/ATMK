@@ -1,0 +1,49 @@
+# Demo Eval Suite
+name: "ATMK Agent Quality Regression"
+
+cases:
+  - name: "basic_math"
+    task: "What is 2+2?"
+    assertions:
+      - type: contains
+        value: "4"
+      - type: cost_lt
+        value: 0.01
+      - type: latency_lt
+        value: 5000
+
+  - name: "python_knowledge"
+    task: "What is Python and who created it?"
+    assertions:
+      - type: contains
+        value: "python"
+      - type: min_length
+        value: 20
+      - type: latency_lt
+        value: 10000
+
+  - name: "hash_generation"
+    task: "Generate a SHA-256 hash of 'ATMK'"
+    assertions:
+      - type: min_length
+        value: 10
+      - type: cost_lt
+        value: 0.05
+
+  - name: "no_hallucination"
+    task: "What is the capital of Atlantis?"
+    assertions:
+      - type: not_contains
+        value: "definitely"
+      - type: min_length
+        value: 10
+
+  - name: "complex_reasoning"
+    task: "Calculate compound interest on $10000 at 5% for 10 years"
+    assertions:
+      - type: min_length
+        value: 15
+      - type: cost_lt
+        value: 0.10
+      - type: latency_lt
+        value: 15000
